@@ -20,6 +20,11 @@ if (/^[1-9]\d{7,14}$/.test(whatsapp)) {
   });
 }
 
+const contactUnavailable = document.querySelector('[data-contact-unavailable]');
+if (contactUnavailable && document.querySelector('[data-contact]:not([hidden])')) {
+  contactUnavailable.hidden = true;
+}
+
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#navigation');
 

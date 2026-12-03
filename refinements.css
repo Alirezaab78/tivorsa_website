@@ -6,16 +6,10 @@ body { font-size: 16px; }
 .button, .text-link { font-size: 14px; }
 .button { min-height: 48px; }
 .eyebrow, .mini-label { font-size: 11px; line-height: 1.5; }
-.section-number { color: #647c71; }
-.light-eyebrow .section-number { color: #b9cfc4; }
 .hero-description { color: #4e645e; font-size: 17px; }
-.hero-note { color: #526b61; font-size: 12px; }
-.hero-bottom { color: #586f65; font-size: 10px; }
-.strip-inner p:first-child { color: #536b60; font-size: 11px; }
 .section-heading > p, .about-lead, .faq-intro, .contact-inner > div:first-child > p:last-child { font-size: 16px; line-height: 1.75; }
 .section-heading > p { max-width: 370px; }
 .service-card { min-height: 360px; }
-.card-top { color: #5d7569; font-size: 11px; }
 .service-card > p, .service-card details p { max-width: none; color: #526761; font-size: 15px; line-height: 1.7; }
 .service-card details { margin-top: auto; }
 .service-card summary, .service-card-cta > a { min-height: 48px; font-size: 13px; color: #24594f; }
@@ -26,17 +20,11 @@ body { font-size: 16px; }
 .service-card details p { margin: 12px 0 0; }
 .benefits h3, .milestone h3, .process-grid h3 { font-size: 16px; line-height: 1.4; }
 .benefits p { color: #c5d7cd; font-size: 15px; }
-.benefits > div > span { color: #a4ddcb; font-size: 11px; }
-.about-bottom { color: #b7cbc0; font-size: 10px; }
 .process-grid article { min-height: 180px; padding: 28px 0 32px; }
 .process-grid article > span { color: #3f786b; font-size: 12px; font-weight: 700; }
 .process-grid h3 { margin: 20px 0 10px; }
 .process-grid p, .milestone p { color: #52685d; font-size: 15px; line-height: 1.7; }
 .process-grid p { max-width: 300px; }
-.project-invitation { background: #fff; }
-.project-invitation-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: end; }
-.project-invitation-inner > div > p:not(.eyebrow) { font-family: var(--serif); font-size: 22px; line-height: 1.5; margin: 0; }
-.project-invitation-inner .text-link { display: inline-block; margin-top: 20px; }
 .faq-list summary { min-height: 64px; font-size: 15px; line-height: 1.5; }
 .faq-list details p { color: #52685d; font-size: 15px; line-height: 1.7; }
 .faq-intro { color: #52685d; }
@@ -49,22 +37,14 @@ body { font-size: 16px; }
 .footer-main h2 { color: #b1c7bb; font-size: 11px; }
 .footer-main > div > a:not(.brand) { font-size: 14px; line-height: 1.5; }
 .footer-bottom { color: #b3c7bb; font-size: 12px; }
-.art-label { font-size: 9px; color: #4c6b5e; }
-.label-web { left: 6%; top: 21%; }
-.label-software { right: 5%; top: 27%; }
-.label-mobile { left: 7%; bottom: 20%; }
-.label-ai { right: 6%; bottom: 17%; }
-.art-caption { color: #4c7063; font-size: 9px; }
 
 @media (max-width: 1050px) {
   .navigation { gap: 14px; font-size: 13px; }
   .navigation .button { gap: 12px; padding-inline: 12px; }
-  .project-invitation-inner { gap: 50px; }
 }
 @media (max-width: 800px) {
   .navigation { gap: 0; font-size: 15px; }
   .navigation > a:not(.button) { min-height: 48px; }
-  .project-invitation-inner { grid-template-columns: 1fr; gap: 30px; }
   .service-card { min-height: 350px; }
   .hero-description { font-size: 16px; }
 }
@@ -73,13 +53,6 @@ body { font-size: 16px; }
   .section h2 { font-size: clamp(37px, 9.5vw, 43px); }
   .contact h2 { font-size: clamp(45px, 12vw, 60px); }
   .hero-art { min-height: 390px; }
-  .art-label { gap: 6px; font-size: 8px; }
-  .art-label strong { font-size: 13px; }
-  .label-icon { width: 25px; height: 25px; font-size: 14px; }
-  .label-web { left: 3%; top: 17%; }
-  .label-software { right: 3%; top: 25%; }
-  .label-mobile { left: 3%; bottom: 18%; }
-  .label-ai { right: 3%; bottom: 12%; }
   .service-card { min-height: 0; padding: 28px; }
   .service-card h3 { margin-top: 25px; }
   .service-card details, .service-card-cta > a { margin-top: 8px; }
