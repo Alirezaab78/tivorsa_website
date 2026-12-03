@@ -1,29 +1,17 @@
-const contactConfig = {
-  businessEmail: '',
-  whatsappNumber: ''
-};
+document.querySelectorAll('[data-copy-target]').forEach((button) => {
+  const target = document.getElementById(button.dataset.copyTarget);
+  const status = button.closest('.contact-method').querySelector('.copy-status');
 
-const email = contactConfig.businessEmail.trim();
-const whatsapp = contactConfig.whatsappNumber.trim();
-
-if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-  document.querySelectorAll('[data-contact="email"]').forEach((link) => {
-    link.href = `mailto:${email}`;
-    link.hidden = false;
+  button.addEventListener('click', async () => {
+    try {
+      if (!target || !navigator.clipboard || !navigator.clipboard.writeText) throw new Error('Clipboard unavailable');
+      await navigator.clipboard.writeText(target.textContent.trim());
+      status.textContent = 'Copied!';
+    } catch {
+      status.textContent = 'Unable to copy. Please select and copy the contact detail.';
+    }
   });
-}
-
-if (/^[1-9]\d{7,14}$/.test(whatsapp)) {
-  document.querySelectorAll('[data-contact="whatsapp"]').forEach((link) => {
-    link.href = `https://wa.me/${whatsapp}`;
-    link.hidden = false;
-  });
-}
-
-const contactUnavailable = document.querySelector('[data-contact-unavailable]');
-if (contactUnavailable && document.querySelector('[data-contact]:not([hidden])')) {
-  contactUnavailable.hidden = true;
-}
+});
 
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#navigation');

@@ -9,7 +9,7 @@ A lightweight, dependency-free static website for Cloudflare Pages. The site use
 - `refinements.css` — readability, interaction, and responsive refinements.
 - `visuals.css` — product mockups, diagrams, and the refined color system.
 - `assets/` — original local SVG interface concepts and benefit icons.
-- `script.js` — contact configuration, mobile navigation, and copyright year.
+- `script.js` — mobile navigation and copyright year.
 - `404.html` — custom Cloudflare Pages not-found page.
 - `favicon.svg`, `robots.txt`, `sitemap.xml` — identity and search-engine files.
 
@@ -23,7 +23,7 @@ Edit the relevant sections in `index.html`; services and FAQ answers use native 
 
 The interface illustrations in `assets/` are conceptual examples, not client work. The hero and service cards use these lightweight local SVGs; update the assets and descriptive text together if you replace them.
 
-Before public launch, set `businessEmail` and `whatsappNumber` in the `contactConfig` object at the top of `script.js` to the verified business details. Enter the WhatsApp number in international format using digits only, including the country code, without `+`, spaces, or punctuation. Valid configured values automatically enable matching email and WhatsApp links in both the contact section and footer. Empty or invalid values keep the corresponding links hidden; JavaScript is required for the links to appear. Test both links before publishing. Until at least one contact method is configured, the contact panel indicates that contact options are unavailable and visitors cannot send an inquiry through the site.
+Email and WhatsApp links are in the contact section and footer of `index.html`, and work without JavaScript. If the contact details change, update both the displayed text and the corresponding `mailto:` and `https://wa.me/` links in both places. The WhatsApp URL uses the international number with digits only.
 
 ## Search engine configuration
 
