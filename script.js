@@ -1,3 +1,25 @@
+const contactConfig = {
+  businessEmail: '',
+  whatsappNumber: ''
+};
+
+const email = contactConfig.businessEmail.trim();
+const whatsapp = contactConfig.whatsappNumber.trim();
+
+if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+  document.querySelectorAll('[data-contact="email"]').forEach((link) => {
+    link.href = `mailto:${email}`;
+    link.hidden = false;
+  });
+}
+
+if (/^[1-9]\d{7,14}$/.test(whatsapp)) {
+  document.querySelectorAll('[data-contact="whatsapp"]').forEach((link) => {
+    link.href = `https://wa.me/${whatsapp}`;
+    link.hidden = false;
+  });
+}
+
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#navigation');
 
@@ -20,6 +42,13 @@ if (menuButton && navigation) {
       menuButton.setAttribute('aria-expanded', 'false');
       navigation.classList.remove('is-open');
       menuButton.focus();
+    }
+  });
+
+  window.matchMedia('(min-width: 801px)').addEventListener('change', (event) => {
+    if (event.matches) {
+      menuButton.setAttribute('aria-expanded', 'false');
+      navigation.classList.remove('is-open');
     }
   });
 }

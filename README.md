@@ -6,7 +6,8 @@ A lightweight, dependency-free static website for Cloudflare Pages. The site use
 
 - `index.html` — website content and sections.
 - `styles.css` — visual system and responsive layouts.
-- `script.js` — mobile navigation and copyright year.
+- `refinements.css` — readability, interaction, and responsive refinements.
+- `script.js` — contact configuration, mobile navigation, and copyright year.
 - `404.html` — custom Cloudflare Pages not-found page.
 - `favicon.svg`, `robots.txt`, `sitemap.xml` — identity and search-engine files.
 
@@ -16,9 +17,9 @@ From the project directory, run `python -m http.server 8000` and visit `http://l
 
 ## Edit content and contacts
 
-Edit the relevant sections in `index.html`; services and FAQ answers use native `<details>` elements. The project invitation section can be replaced with verified portfolio entries when available. No sample client projects or testimonials are included.
+Edit the relevant sections in `index.html`; services and FAQ answers use native `<details>` elements. The project invitation is separate from any future portfolio: add a new section for verified projects when available. No sample client projects or testimonials are included.
 
-Email and WhatsApp details have not been supplied, so the contact section and footer clearly say they are coming soon. Once verified, replace the placeholders in `#contact` with an email link such as `<a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a>` and a WhatsApp link such as `<a href="https://wa.me/YOUR_INTERNATIONAL_NUMBER">WhatsApp</a>` (international digits only, without `+`, spaces, or punctuation). Update the footer to match. Test both links before publishing.
+Set `businessEmail` and `whatsappNumber` in the `contactConfig` object at the top of `script.js` to the verified business details. Enter the WhatsApp number in international format using digits only, including the country code, without `+`, spaces, or punctuation. Valid configured values automatically enable matching email and WhatsApp links in both the contact section and footer. Empty or invalid values keep the corresponding links hidden; JavaScript is required for the links to appear. Test both links before publishing. Until at least one contact method is configured, visitors cannot send an inquiry through the site.
 
 ## Search engine configuration
 
